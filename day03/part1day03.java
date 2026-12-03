@@ -43,11 +43,7 @@ public class part1day03{
                     }
                 }
             }
-
         }
-
         System.out.println(result);
-
-
     }
 }
